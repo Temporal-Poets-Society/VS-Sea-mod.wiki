@@ -26,11 +26,12 @@ Longer, higher waves. Crest foam starts to show, and the surface breaks into str
 
 ![Open sea at force 11 seen from higher up: big swells, spray in the foreground](images/open-sea-force11.jpg)
 
-Taken from 18 blocks up so the swells fit in the frame. Big swells roll through. Under a bright sky and without the spray, which came later the same day, this hardly looks like a storm; see [[Rough sea|Rough-sea]] for force 12 with storm weather and crest spray.
+Taken from 18 blocks up so the swells fit in the frame. Big swells roll through. This shot is from before storm seas were made steeper the same day: at force 11 the waves are now a little shorter for their height. Under a bright sky and without spray it hardly looks like a storm; see [[Rough sea|Rough-sea]] for force 12 with storm weather, the steeper sea and crest spray.
 
 ## What decides the waves
 
 - **The wind of the past hours, not of this moment.** A sudden gale takes about 3 game hours to raise its sea (unless `built`), and the sea dies down slowly afterwards.
+- **Steeper in a storm.** Up to a gale the sea is about 30 times as long as it is high; in stronger winds it gets steeper, down to 18 times at force 12.
 - **A spectrum, not one wave.** There are 414 wave trains (23 lengths × 18 directions); each place rides the strongest 24 of them.
 - **The same on every side.** The server and every client work out the sea from the game time and the wind. Apart from a clock, nothing about the waves is sent while playing.
 - **The weather comes from elsewhere.** With Earth installed, Earth's storms and seasons drive the wind. Without Earth, Sea follows a steady wind set in `sea.json` (`SeaWindFrom`, `SeaWindStrength`). Any mod can provide the weather through the [[open sea contracts|Open-sea-contracts]].
