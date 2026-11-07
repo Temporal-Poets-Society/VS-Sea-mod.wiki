@@ -26,7 +26,7 @@ Longer, higher waves. Crest foam starts to show, and the surface breaks into str
 
 ![Open sea at force 11 seen from higher up: big swells, spray in the foreground](images/open-sea-force11.jpg)
 
-Taken from 18 blocks up so the swells fit in the frame. Big swells roll through, and spray blows off the nearest crest at the bottom of the frame.
+Taken from 18 blocks up so the swells fit in the frame. Big swells roll through. Under a bright sky and without the spray, which came later the same day, this hardly looks like a storm; see [[Rough sea|Rough-sea]] for force 12 with storm weather and crest spray.
 
 ## What decides the waves
 

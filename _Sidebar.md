@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Waves in game|Waves-in-game]]
+- [[Rough sea|Rough-sea]]
 - [[Coasts]]
 - [[Open sea contracts|Open-sea-contracts]]
 - [[Commands]]

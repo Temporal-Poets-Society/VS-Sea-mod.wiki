@@ -7,12 +7,13 @@ Sea was made for the [Earth](https://mods.vintagestory.at/earth) world mod, whic
 ## Status
 
 - **Released:** 0.5.2 (ModDB).
-- **This repository's `main`:** 0.6.0-pre.1, a development build. It adds waves on beaches, the lee of land, rip currents, swash and reflection, plus the **open sea contracts**. The contracts let other mods read the sea and keep water out of their hulls without depending on Sea's DLL.
+- **This repository's `main`:** 0.6.0-pre.1, a development build. It adds waves on beaches, the lee of land, rip currents, swash, reflection and spray off storm crests, plus the **open sea contracts**. The contracts let other mods read the sea and keep water out of their hulls without depending on Sea's DLL.
 - **Tested in game on 7 November 2026** on a singleplayer test bench. Server and client give identical answers at sea and at the shore, and the frame rate holds at the 60 fps cap. Still to check: multiplayer with two clients, Earth worlds, and Rough Seas installed alongside.
 
 ## Pages
 
 - [[Waves in game|Waves-in-game]]: screenshots from calm to storm.
+- [[Rough sea|Rough-sea]]: a force 12 storm, crest spray and a ship in it.
 - [[Coasts]]: the lee of land, surf, swash and currents.
 - [[Open sea contracts|Open-sea-contracts]]: for mod authors who want their boats on Sea's water.
 - [[Commands]]: chat commands and diagnostics.
