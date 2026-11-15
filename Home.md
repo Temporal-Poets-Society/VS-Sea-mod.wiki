@@ -1,25 +1,45 @@
 # Sea
 
-**Sea** is a [Vintage Story](https://www.vintagestory.at/) 1.22 mod that replaces vanilla's random water bumps with a sea that follows the wind. Waves travel downwind, build up and die down with the wind of the past hours, bend around islands, slow and steepen over shallows, and break on beaches. Every client and the server compute the same sea, so ships can ride it in multiplayer.
+Sea gives Vintage Story's oceans real waves. They travel downwind, build up in a storm and calm down slowly after it,
+turn and break on beaches, and are the same for every player, so boats and ships can ride them. Vanilla boats follow
+the waves, the sailboat sails by the wind, and a boat can take on water in a storm. Sea also redraws the water: sun and
+moon glitter, the sky reflected in the sea, foam on breaking crests and surf.
 
-Sea was made for the [Earth](https://mods.vintagestory.at/earth) world mod, which supplies the weather, but it also works on its own with a steady configured wind.
+This wiki describes **Sea 0.6.1** for Vintage Story 1.22.
 
-## Status
+![A raft on a calm evening sea](images/raft-on-open-sea.webp)
 
-- **Released:** 0.5.2 (ModDB).
-- **This repository's `main`:** 0.6.0-pre.1, a development build. It adds waves on beaches, the lee of land, rip currents, swash, reflection, steeper storm seas and spray off breaking crests, plus the **open sea contracts**. The contracts let other mods read the sea and keep water out of their hulls without depending on Sea's DLL.
-- **Tested in game on 7 November 2026** on a singleplayer test bench. Server and client give identical answers at sea and at the shore, and the frame rate holds at the 60 fps cap. Still to check: multiplayer with two clients, Earth worlds, and Rough Seas installed alongside.
+## What it needs and what it works with
+
+- **Vintage Story 1.22.0 or later.** Install it on the server and on every client (it is needed on both sides).
+- **Nothing else is needed.** Without a weather mod the sea follows a steady breeze from the config.
+- It was made primarily for **Earth**: on an Earth world the waves follow Earth's real winds and storms. It also works
+  with **Cylinder World** (the waves repeat seamlessly around the ring), **World Map** (the far sea) and the ship mods.
+  See [Compatibility](Compatibility).
+
+## Install
+
+Put `sea-0.6.1.zip` into your `Mods` folder (on a server, the server's `Mods` folder; every player needs the same
+version). It works in new and existing worlds.
+
+## Quick start
+
+1. Start or open a world and go to the sea.
+2. Type `/sea` to see the wind and the waves where you stand, and where the wind comes from.
+3. To see a storm sea at once, an admin can type `/sea setwind W 1 0 built` (a storm from the west, fully built, until
+   `/sea clearwind`).
+4. Take a raft or a sailboat out: they rise and fall with the waves, and the sailboat's sail turns to the wind.
 
 ## Pages
 
-- [[Waves in game|Waves-in-game]]: screenshots from calm to storm.
-- [[Rough sea|Rough-sea]]: a force 12 storm, its steeper sea, crest spray and a ship in it.
-- [[Coasts]]: the lee of land, surf, swash and currents.
-- [[Open sea contracts|Open-sea-contracts]]: for mod authors who want their boats on Sea's water.
-- [[Commands]]: chat commands and diagnostics.
-- [[Testing]]: how the mod is checked, offline and in game.
+- [Waves and wind](Waves-and-wind): where the wind comes from, how the sea builds and calms, storms.
+- [Coasts](Coasts): waves turning and breaking on beaches, sheltered water, waves thrown back by cliffs, currents
+  and rips, swash.
+- [Boats](Boats): rafts and sailboats on the waves, sailing by the wind, water aboard and bailing.
+- [The water's look](The-waters-look): sun and moon glitter, sky reflections, foam and spray, night light.
+- [Settings](Settings), [Commands](Commands), [Compatibility](Compatibility), [FAQ](FAQ).
 
-## Related
+## Versions and problems
 
-- [Ships](https://github.com/Temporal-Poets-Society/VS-Ships-mod): sailing ships that ride Sea's waves. Ships also runs without Sea, through the contracts.
-- License: GPL-3.0. The contract text itself is meant to be free for any mod to implement.
+0.6.1 is the current release. Report problems on Sea's Mod DB page or in this repository's issues, if they are
+enabled. `.sea` (client) and `/sea` (server) show what Sea is doing and help with a report.

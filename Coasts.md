@@ -1,35 +1,55 @@
 # Coasts
 
-Near land, Sea reads the blocks under and around the water into a coast map (32-block tiles, worked out in the background) and changes the waves to match.
+**Vanilla:** waves look the same at the shore as in open water.
 
-## The lee of land
+**Sea:** near coasts the waves feel the sea floor (config `Surf`, on by default). Sea reads the depth from the blocks
+around you, so a channel you dig, a pier or a sea wall changes the surf too.
 
-![A cove in a force 10 storm: rough open sea outside, calm water inside the sheltered cove](images/cove-lee-storm.jpg)
+## Waves on beaches
 
-A force 10 wind from the north-west, seen from above a sheltered cove. The open sea beyond the sea stacks is rough, while the water behind the headland stays nearly flat.
+- Over shallow water the swell turns until its crests run along the beach, grows as the water gets shallower, and
+  steepens into breakers with a peaked crest and a steep face toward the shore.
+- A wave can't be higher than the depth allows, so it breaks before it gets too high for the water.
+- Breaking surf is drawn white and throws spray.
+- Crests reach a beach one stretch after another, not all at once.
 
-For every column, the coast map looks upwind in 8 directions for land and lets less of the sea through the nearer the land is. Swell bends in behind islands by that share. The wind's own short sea comes back with the fetch, the stretch of open water it has to grow over: short waves come back first, longer ones further out.
+## Sheltered water
 
-![A small cove with two grassy islets and calm, clear shallows](images/cove-lee-islets.jpg)
+Islands and headlands keep waves off the water behind them. Swell and long waves bend in behind land partly; the wind's
+own short waves come back further out, and longer ones only with more open water.
 
-A cove behind two islets. The shallows inside are calm and clear, while the sea outside them moves.
+## Waves thrown back
 
-## Surf
+A cliff, a sea wall or a steep rocky shore throws back the waves running at it; a gently sloping beach throws back almost none.
+In front of a wall the incoming and reflected waves meet, and the water stands up and down in place with crests up to
+twice as high.
 
-- **Shoaling and refraction.** Over shallow water the swell turns until its crests run along the beach. It grows as the water shallows, up to the height the depth allows (significant height at most 0.6 × depth).
-- **Breakers.** The waves steepen into a peaked crest with a steep face toward the shore. Breaking surf draws whitewater and throws spray.
-- **Crests reach the shore at an angle,** one stretch of beach after another, not everywhere at once.
-- **Reflection.** Cliffs, sea walls and steep rocky shores throw waves back. In front of a wall the water stands up and down in place.
+## Currents and rips
 
-On gently sloping coasts the surf zone is narrow, which makes it hard to see from a distance. On the test world's marshy shores the breaking band was only about 8 blocks wide at the waterline (`.sea coast`: breaking 1.0, whitewater 0.2 at 1.9 blocks deep). Exposed sandy beaches facing the wind show surf best.
+- Waves breaking at an angle drive water along the beach.
+- The water they pile up runs back out to sea through **rip channels**: fixed places along gently sloping beaches, about
+  250 blocks apart on average. Over a rip the breakers have a gap and the waves bow seaward.
+- Rafts and sailboats drift with the current.
 
-## Swash and currents
+## Swash
 
-- **Swash.** Each wave runs up the beach as a thin sheet with a white front, as high as Stockdon's run-up formula gives for that stretch. The sand stays dark and wet for a few seconds.
-- **Longshore current.** Waves breaking at an angle drive water along the beach (Komar 1979).
-- **Rip channels.** The water piled up on the beach runs back out to sea through rip channels. They sit at fixed places along gentle sandy beaches, on average about 250 blocks apart. Over a rip the breakers have a gap.
-- **Things afloat drift.** Rafts, sailboats, Ships' rowing boats and ships move with the current.
+Each wave runs up the beach as a thin sheet with a white front, higher on open beaches than in sheltered coves. The sand
+stays dark and wet for a few seconds after it.
 
-## It follows the blocks
+## Seeing it
 
-If you dig a channel or build a pier or a sea wall, Sea scans the chunk again and reworks the tiles that see it. `.sea coast` shows what the coast map costs. On the test bench that was about 0.9 ms per column scan on the main thread and about 7 ms per tile in the background.
+`.sea coast` shows the coast where you stand: the depth, how much of the sea gets past the land, how steep the shore is,
+how much is thrown back, breaking, whitewater, the current and any rip.
+
+## Limits
+
+- The coast is worked out within about 110 blocks of you; farther out the water eases into the open sea.
+- Sheltered gulfs, and lakes the world's ocean map counts as sea, still get the open sea's waves away from their
+  shores, because the sea's size comes from the weather, not from how much open water is around.
+- On a Cylinder World ring whose seam position or circumference isn't a multiple of 32 blocks there is no surf;
+  `.sea coast` says so.
+- Shallow banks far from land don't hold the sea down.
+- A boat in front of a wall rises and falls but isn't pushed to and fro by the reflected waves.
+- Where the waves change size within a block or two (the foot of a cliff, the edge of a rip in a storm) the water can
+  look folded at a few points.
+- Checked in game on one client.
