@@ -1,11 +1,11 @@
 # Sea
 
 Sea gives Vintage Story's oceans real waves. They travel downwind, build up in a storm and calm down slowly after it,
-turn and break on beaches, and are the same for every player, so boats and ships can ride them. Vanilla boats follow
+and are the same for every player, so boats and ships can ride them. Vanilla boats follow
 the waves, the sailboat sails by the wind, and a boat can take on water in a storm. Sea also redraws the water: sun and
-moon glitter, the sky reflected in the sea, foam on breaking crests and surf.
+moon glitter, the sky reflected in the sea, foam on breaking crests (and surf on beaches, with coasts on).
 
-This wiki describes **Sea 0.6.1** for Vintage Story 1.22.
+This wiki describes **Sea 0.6.2** for Vintage Story 1.22.
 
 ![A raft on a calm evening sea](images/raft-on-open-sea.webp)
 
@@ -19,7 +19,7 @@ This wiki describes **Sea 0.6.1** for Vintage Story 1.22.
 
 ## Install
 
-Put `sea-0.6.1.zip` into your `Mods` folder (on a server, the server's `Mods` folder; every player needs the same
+Put `sea-0.6.2.zip` into your `Mods` folder (on a server, the server's `Mods` folder; every player needs the same
 version). It works in new and existing worlds.
 
 ## Quick start
@@ -33,13 +33,13 @@ version). It works in new and existing worlds.
 ## Pages
 
 - [Waves and wind](Waves-and-wind): where the wind comes from, how the sea builds and calms, storms.
-- [Coasts](Coasts): waves turning and breaking on beaches, sheltered water, waves thrown back by cliffs, currents
-  and rips, swash.
+- [Coasts](Coasts) (off by default since 0.6.2): waves turning and breaking on beaches, sheltered water, waves thrown back by cliffs, currents
+  and rips.
 - [Boats](Boats): rafts and sailboats on the waves, sailing by the wind, water aboard and bailing.
 - [The water's look](The-waters-look): sun and moon glitter, sky reflections, foam and spray, night light.
 - [Settings](Settings), [Commands](Commands), [Compatibility](Compatibility), [FAQ](FAQ).
 
 ## Versions and problems
 
-0.6.1 is the current release. Report problems on Sea's Mod DB page or in this repository's issues, if they are
+0.6.2 is the current release. Report problems on Sea's Mod DB page or in this repository's issues, if they are
 enabled. `.sea` (client) and `/sea` (server) show what Sea is doing and help with a report.

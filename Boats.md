@@ -10,7 +10,7 @@ storm. No ship mod is needed.
 
 - The hull rises, falls, pitches and rolls with the waves under it (up to 30°). The raft responds at once; the heavier
   sailboat a little later, so a rising crest can overtake its side.
-- Boats drift with the surf's current near beaches.
+- With coasts on (`Coasts` in [Settings](Settings)), boats drift with the surf's current near beaches.
 - The view from a boat follows the real wave surface: a trough doesn't put you underwater, but a crest over you does,
   and so does water in the boat.
 

@@ -19,7 +19,7 @@ World Map's far sea. Stars aren't reflected. Setting: `SkyReflections`.
 - **Whitecaps:** foam on breaking crests, opening into lace and fading behind the crest, more as the wind rises.
 - **Spray:** from about Beaufort 5 the wind tears spray off breaking crests near you; from a gale it also blows
   spindrift low and fast downwind.
-- **Surf:** breaking waves on beaches draw whitewater and throw spray (see [Coasts](Coasts)).
+- **Surf:** with coasts on, breaking waves on beaches draw whitewater and throw spray (see [Coasts](Coasts)).
 - `.sea foam all|off` shows or hides Sea's foam on your own game: whitecaps, surf whitewater and spray.
 
 ## Night

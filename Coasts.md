@@ -2,8 +2,12 @@
 
 **Vanilla:** waves look the same at the shore as in open water.
 
-**Sea:** near coasts the waves feel the sea floor (config `Surf`, on by default). Sea reads the depth from the blocks
-around you, so a channel you dig, a pier or a sea wall changes the surf too.
+**Off by default since 0.6.2,** until the coasts are reworked: near coasts the waves showed borders where they turn
+toward the shore. Without them the open sea's waves run up to every shore. To try them, an admin sets `Coasts` to
+`true` in the server's `sea.json` (see [Settings](Settings)) and restarts. This page describes them as they are then.
+
+**Sea:** near coasts the waves feel the sea floor (config `Coasts`). Sea reads the depth from the blocks around you, so
+a channel you dig, a pier or a sea wall changes the surf too.
 
 ## Waves on beaches
 
@@ -33,8 +37,8 @@ twice as high.
 
 ## Swash
 
-Each wave runs up the beach as a thin sheet with a white front, higher on open beaches than in sheltered coves. The sand
-stays dark and wet for a few seconds after it.
+Off since 0.6.2, until it is reworked. In 0.6.0 and 0.6.1 each wave ran up the beach as a thin sheet with a white front
+and left the sand dark for a few seconds, but it was drawn as whole pale squares, on grass as well as on sand.
 
 ## Seeing it
 
